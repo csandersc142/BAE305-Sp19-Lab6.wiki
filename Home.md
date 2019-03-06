@@ -6,7 +6,11 @@
 The primary goal of this lab was to utilize sensors to actuate motors appropriately in a small robot. Specifically, an arduino board was programed with parameters and hooked up to two infrared sensors. The sensors would relay voltages to the arduino and the robot would respond appropriately.
 
 #Materials
+
+
 1x SparkFun RedBoard
+
+
 1x Arduino Robot from BAE 305 Lab 1
 
 
@@ -15,11 +19,23 @@ The primary goal of this lab was to utilize sensors to actuate motors appropriat
 
 
 2x Infrared Sensors (built in to robot chassis)
+
+
 1x Micro USB Cord
+
+
 Arduino Program on Laptop PC
+
+
 Length of Black Electrical Tape
+
+
 Tabletop
+
+
 Tile Floor
+
+
 
 #Assembly
 
@@ -114,8 +130,14 @@ Finally, the last code was written to make the robot drive straight for five fee
 
 
 #Test Equipment
+
+
 1x Fluke Digital Multimeter
+
+
 1x Stopwatch
+
+
 
 #Test Procedures
 
