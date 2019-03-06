@@ -1,11 +1,11 @@
-#Lab 6 - Simple Robot Sensing and Movement
+# Lab 6 - Simple Robot Sensing and Movement
 
-#By: Chris Sanders and Brad Ballard
+# By: Chris Sanders and Brad Ballard
 
-#Summary
+# Summary
 The primary goal of this lab was to utilize sensors to actuate motors appropriately in a small robot. Specifically, an arduino board was programed with parameters and hooked up to two infrared sensors. The sensors would relay voltages to the arduino and the robot would respond appropriately.
 
-#Materials
+# Materials
 
 
 1x SparkFun RedBoard
@@ -37,7 +37,7 @@ Tile Floor
 
 
 
-#Assembly
+# Assembly Procedures
 
 First, the voltages of each sensor were recorded while over the table top, over the tile floor, or over a flashlight.  These values were used to determine the voltage value to use when distinguishing between surfaces.
 
@@ -129,7 +129,7 @@ Finally, the last code was written to make the robot drive straight for five fee
 ![](https://github.com/csandersc142/BAE305-Sp19-Lab6/blob/master/IMG_1041.MOV)
 
 
-#Test Equipment
+# Test Equipment
 
 
 1x Fluke Digital Multimeter
@@ -139,7 +139,7 @@ Finally, the last code was written to make the robot drive straight for five fee
 
 
 
-#Test Procedures
+# Test Procedures
 
 For the most part, see Assembly Procedures above.  Arduino was used to test and was changed on the fly to find appropriate values.  To clarify,in the first part of this lab we took measurements of the responding voltage outputs as the sensors were placed over various surfaces and lighting parameters using the Fluke DMM.
 
@@ -147,7 +147,7 @@ In the second part of the lab, we used the stopwatch to determine how long it to
 
 To find the slowest possible speed that the robot could travel and move its own weight, we used trial and error.
 
-#Test Results
+# Test Results
 
 The Table below provides the results for the sensor values on various surfaces:
 
@@ -172,7 +172,7 @@ Question 1:  The value we used to differentiate between floor (lower than 3.5V) 
 
 
 
-#Discussion
+# Discussion
 
 Several important decisions took place during this lab in order to achieve good results.  First, selecting the value of 3.5 volts to compare between tile and tape was very intuitive.  This is because using a value that would work for both sensors allowed us to only worry about one value while coding.  This reduced the possibility of error and also made it easier to focus on learning the functionalities of arduino and of our robot.  This meant that our robot was at least highly likely to be reading and processing the sensor data correctly so that we wouldn’t have to worry about that part of the codes when troubleshooting other sections.
 
